@@ -1,0 +1,12 @@
+{
+  "normal": {
+    "file": "RustOVH-RP-r53-normal.zip",
+    "sha1": "987e44c508d7a1c3459cf77199e25cc55565d042",
+    "bytes": 48080520
+  },
+  "lite": {
+    "file": "RustOVH-RP-r53-lite.zip",
+    "sha1": "198c99ea2787366ef09371ddbaf22aa95147508b",
+    "bytes": 37656750
+  }
+}
